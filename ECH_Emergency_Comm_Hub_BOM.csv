@@ -1,0 +1,32 @@
+Reference,Qty,Value,Footprint,Note
+"C1, C2",2,10uF/25V,C_0805,
+C12,1,1uF,C_0805,
+"C3, C4, C9, C11, C13",5,100nF,C_0805,
+"C5, C6",2,22uF/10V,C_0805,
+"C7, C8, C10",3,10uF,C_0805,
+D1,1,SS34,D_SMA,
+D2,1,GREEN,LED_0805,
+F1,1,3A polyfuse,F_1206,
+J1,1,12V_IN,TB_2P_5.08,12 V battery / vehicle / solar-charger input
+J2,1,UART_PROG,HDR1x4_V,Serial programming header
+J3,1,KEYPAD_4x4,HDR1x8_H,4x4 membrane keypad
+J4,1,OLED_1.3,HDR1x4_V,SH1106/SSD1306 I2C OLED
+J5,1,ACCEL_MPU6050,HDR1x5_V,MPU6050 crash-detect module
+J6,1,SIM7600_MODULE,HDR1x12_V,SIM7600E-H 4G VoLTE module socket (RF to its own U.FL/SMA)
+J7,1,MODEM_AUDIO,HDR1x4_V,Electret mic + speaker for hands-free voice
+J9,1,MAX98357A_AMP,HDR1x6_V,MAX98357A I2S Class-D amplifier module (3 W speaker)
+L1,1,6.8uH/4A,L_5040,
+"Q1, Q2",2,MMBT3904,SOT-23,
+R1,1,75k,R_0805,
+"R10, R11",2,4.7k,R_0805,
+"R2, R8, R9, R12",4,10k,R_0805,
+"R3, R6",2,100k,R_0805,
+R4,1,47k,R_0805,
+"R5, R13, R14",3,1k,R_0805,
+R7,1,22k,R_0805,
+SW1,1,RESET,SW_TACT_6,
+SW2,1,BOOT,SW_TACT_6,
+SW3,1,SOS,SW_TACT_6,
+U1,1,TPS54302,SOT-23-6,"3 A, 17 V synchronous buck (12 V to 5 V)"
+U2,1,AMS1117-3.3,SOT-223,3.3 V LDO for ESP32-S3 and peripherals
+U3,1,ESP32-S3-WROOM-1U,ESP32-S3-WROOM-1U,"Dual-core MCU with Wi-Fi/BLE, U.FL port for the external 2.4 GHz Yagi"
